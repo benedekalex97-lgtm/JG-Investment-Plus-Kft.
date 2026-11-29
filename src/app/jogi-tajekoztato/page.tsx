@@ -42,10 +42,21 @@ import { legalNotice } from "@/content/legal-notice";
 
 const pageTitle = `${legalNotice.heading} · ${meta.wordmark}`;
 
+/*
+ * Meta description (audit 3.1, 2026-11-29): korábban az oldal a főoldal
+ * 246 karakteres SITE_DESCRIPTION-jét örökölte. Az itteni szöveg NEM új
+ * marketingszöveg: kizárólag az oldal meglévő
+ * szakaszcímeinek felsorolása (legal-notice.ts heading mezői).
+ * Bármilyen tartalmi módosítás K&H-jóváhagyás után (ld. src/lib/seo.ts).
+ */
+const pageDescription =
+  "Szerepek és felelősség, tevékenységi keretek és korlátok, kockázatok, jogi nyilatkozat, panaszkezelés és jogorvoslat, valamint impresszum.";
+
 export const metadata: Metadata = {
   title: pageTitle,
+  description: pageDescription,
   alternates: { canonical: "/jogi-tajekoztato" },
-  openGraph: { ...baseOpenGraph, title: pageTitle, url: "/jogi-tajekoztato" },
+  openGraph: { ...baseOpenGraph, title: pageTitle, description: pageDescription, url: "/jogi-tajekoztato" },
 };
 
 /** Ékezetek nélküli, kötőjeles azonosító a címsorokhoz (csak horgony-cél, nem tartalom). */

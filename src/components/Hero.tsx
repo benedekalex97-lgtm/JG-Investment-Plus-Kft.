@@ -21,8 +21,9 @@ import WorldPanorama from "./world-panorama/WorldPanorama";
  * nem mozog térképrészlet.
  *
  * Korábbi változatok: a v2.0 „Architectural Flow" (HeroArchitecturalFlow) és
- * a v1.x gyertyakorridor (hero-market-corridor.webp, HeroMarketMotion) a
- * repositoryban maradt, de a Hero NEM rendereli őket.
+ * a v1.x gyertyakorridor (hero-market-corridor.webp, HeroMarketMotion)
+ * 2026-11-29-én a hozzájuk tartozó CSS-sel együtt törölve; a git-előzmény
+ * őrzi őket.
  *
  * A lenti v1.x előzmény-jegyzet történeti; az aktuális rétegrend a
  * komponens markupja fölött áll.

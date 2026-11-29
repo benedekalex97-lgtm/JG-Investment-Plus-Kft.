@@ -5,10 +5,10 @@ import { faq } from "@/content/faq";
 /**
  * Faq — 05. szakasz, „Gyakori kérdések".
  *
- * SZERKEZET: natív <details>/<summary>. A projekt egyetlen meglévő
- * accordionja (LegalAccordion) kliens-komponens és egyszerre csak egy panelt
- * enged nyitva, a GYIK viszont többet is nyitva tarthat, és a tartalma nem
- * függhet a JavaScripttől — ezért itt a böngésző saját megoldása a megfelelő.
+ * SZERKEZET: natív <details>/<summary>. A GYIK több kérdést is nyitva
+ * tarthat, és a tartalma nem függhet a JavaScripttől — ezért itt a böngésző
+ * saját megoldása a megfelelő (a korábbi, egyszerre egy panelt nyitó
+ * LegalAccordion kliens-komponenst 2026-11-29-én töröltük).
  *
  *   – a kérdések ÉS a válaszok az első kiszolgált HTML-ben ott vannak,
  *     bezárt állapotban is (a böngésző a zárt <details> tartalmát nem
