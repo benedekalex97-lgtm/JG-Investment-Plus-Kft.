@@ -162,6 +162,11 @@ rövid bevezető → egyetlen CTA), alatta két visszafogott információs sávv
 kötelező státuszközléssel és a kiemelt kockázati figyelmeztetéssel. Mögötte
 teljes felületen fut a japángyertya-háttéranimáció.
 
+> **Történeti leírás.** A `HeroMarketMotion` és a `HeroArchitecturalFlow`
+> komponenst (a hozzájuk tartozó CSS-sel) 2026-11-29-én töröltük; a Hero
+> háttere ma a Világpiaci panoráma (`src/components/world-panorama/`,
+> `docs/world-panorama.md`). A lenti részek a korábbi állapotot írják le.
+
 Rétegek (alulról):
 
 1. Porcelain háttér
@@ -333,23 +338,20 @@ npm run build
 ```
 src/
   app/
-    globals.css              design tokenek (@theme, Signal Berryvel), .hero-veil,
-                              .hero-cta-primary, reduced-motion (globális CSS-effektek)
+    globals.css              design tokenek (@theme, Signal Berryvel), .wp-* (Hero-panoráma),
+                              reduced-motion (globális CSS-effektek)
     layout.tsx                next/font/google (Newsreader, Inter)
     page.tsx                  skip link + szakaszok összeállítása
   components/
     Header.tsx                logó-lockup, navigáció, billentyűzetes mobilmenü + focus trap
     Logo.tsx                  JG Logo System v1.0 (mark / horizontal / stacked)
     Hero.tsx                  Hero + rövid státuszközlés (jogi hierarchia 1. szint)
-    HeroMarketMotion.tsx      rendezett japángyertya-háttéranimáció (kliens Canvas,
-                              master market path; reduced-motion + pause-kezeléssel)
+    world-panorama/           Hero: Világpiaci panoráma (three.js; ld. docs/world-panorama.md)
     About.tsx  Services.tsx  WhyJG.tsx  Process.tsx    01–04. szakasz
     CtaBand.tsx               konverziós CTA-sáv (az oldal egyetlen Carbon szakasza)
     Faq.tsx                   04. szakasz — Gyakori kérdések (natív details/summary;
                               tartalma: src/content/faq.ts)
     OfficialDocuments.tsx     05. szakasz — hivatalos dokumentumok linklistája
-    LegalAccordion.tsx        kliens accordion (aria-expanded/-controls; a tartalom
-                              összecsukva is a DOM-ban marad)
     Contact.tsx                elérhetőségek, üzleti órák, űrlap-prototípus
     LegalRiskBlock.tsx         jogi tájékoztató, panaszkezelés, impresszum
     Footer.tsx

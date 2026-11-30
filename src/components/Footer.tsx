@@ -94,6 +94,7 @@ export default function Footer({
                 className="font-medium text-porcelain underline decoration-white/30 underline-offset-4 transition-colors hover:text-signal-berry-light hover:decoration-signal-berry-light"
               >
                 {footer.licenseLine.number}
+                <span className="sr-only"> (új lapon nyílik meg)</span>
               </a>
             </p>
             <p className="max-w-[80ch] text-sm leading-relaxed text-cool-silver">
@@ -134,6 +135,9 @@ export default function Footer({
                     className="inline-flex min-h-11 items-center text-[0.9375rem] font-medium text-porcelain underline decoration-white/30 underline-offset-4 transition-colors hover:text-signal-berry-light hover:decoration-signal-berry-light"
                   >
                     {link.label}
+                    {link.href.startsWith("http") ? (
+                      <span className="sr-only"> (új lapon nyílik meg)</span>
+                    ) : null}
                   </a>
                 ) : (
                   /*

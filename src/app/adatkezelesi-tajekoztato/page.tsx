@@ -8,10 +8,22 @@ import { privacyPolicy } from "@/content/privacy-policy";
 
 const pageTitle = `${privacyPolicy.title} · ${meta.wordmark}`;
 
+/*
+ * Meta description (audit 3.1, 2026-11-29): korábban az oldal a főoldal
+ * 246 karakteres SITE_DESCRIPTION-jét örökölte. Az itteni szöveg NEM új
+ * marketingszöveg: az első mondat a tájékoztató
+ * bevezetőjének (privacyPolicy.intro) rövidített tényállítása, a második
+ * az oldal szakaszcímeinek összefoglalása.
+ * Bármilyen tartalmi módosítás K&H-jóváhagyás után (ld. src/lib/seo.ts).
+ */
+const pageDescription =
+  "A JG Investment Plus a K&H Értékpapír nevében, adatfeldolgozóként kezel személyes adatokat. Jogalapok, érintetti jogok, jogorvoslat és a weboldal adatkezelése.";
+
 export const metadata: Metadata = {
   title: pageTitle,
+  description: pageDescription,
   alternates: { canonical: "/adatkezelesi-tajekoztato" },
-  openGraph: { ...baseOpenGraph, title: pageTitle, url: "/adatkezelesi-tajekoztato" },
+  openGraph: { ...baseOpenGraph, title: pageTitle, description: pageDescription, url: "/adatkezelesi-tajekoztato" },
 };
 
 /** Ékezetek nélküli, kötőjeles azonosító a címsorokhoz (csak horgony-cél, nem tartalom). */

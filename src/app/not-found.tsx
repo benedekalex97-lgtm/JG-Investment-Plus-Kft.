@@ -20,6 +20,9 @@ import { hero, meta, nav } from "@/content/homepage";
 
 export const metadata: Metadata = {
   title: `Az oldal nem található · ${meta.wordmark}`,
+  // Az oldalon látható szöveg rövidítése (a 404 noindex, csak a megosztott
+  // link előnézetéhez és a böngészőfülhöz számít).
+  description: "A keresett oldal nem létezik, vagy megváltozott a címe. A főoldalról minden tartalmunk elérhető.",
 };
 
 export default function NotFound() {
